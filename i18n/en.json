@@ -1,0 +1,141 @@
+{
+  "page": {
+    "title": "Retgod — Digital Development",
+    "lang": "en"
+  },
+  "nav": {
+    "services": "Services",
+    "how": "How It Works",
+    "portfolio": "Portfolio",
+    "about": "About",
+    "faq": "FAQ",
+    "cta": "Talk on WhatsApp →",
+    "ctaMobile": "💬 Talk on WhatsApp →"
+  },
+  "hero": {
+    "badge": "Available for new projects",
+    "title": "We build digital products that",
+    "titleHighlight": "actually work.",
+    "subtitleBefore": "Web, mobile and ",
+    "subtitleAfter": " — 15 years delivering top-tier code with the most advanced technologies on the market.",
+    "ctaPrimary": "💬 Talk on WhatsApp now →",
+    "ctaSecondary": "View portfolio ↓"
+  },
+  "services": {
+    "title": "What Retgod delivers",
+    "subtitle": "We're not limited to a single stack. We use the right technology for the right project.",
+    "web": {
+      "title": "Web Development",
+      "desc": "Web systems, portals, e-commerce, dashboards, APIs and integrations. Impressive interface, solid backend.",
+      "li1": "Institutional websites and landing pages",
+      "li2": "Systems and SaaS platforms",
+      "li3": "E-commerce and online stores",
+      "li4": "REST APIs & third-party integrations",
+      "li5": "PWA and real-time applications"
+    },
+    "mobile": {
+      "title": "Mobile Development",
+      "desc": "Apps people actually use. Native or cross-platform — with performance, UX and design that converts.",
+      "li1": "iOS and Android apps",
+      "li2": "Cross-platform (React Native, Flutter)",
+      "li3": "Camera, GPS, notifications integration",
+      "li4": "Fast MVP to mature product",
+      "li5": "App store publishing included"
+    },
+    "games": {
+      "title": "Games",
+      "desc": "Games with soul. Engaging mechanics, impressive visuals — from mobile indie to full experiences.",
+      "li1": "2D and 3D games",
+      "li2": "Mobile games for iOS and Android",
+      "li3": "Browser games (WebGL)",
+      "li4": "Game prototypes and MVPs",
+      "li5": "Modern engines and realistic physics"
+    }
+  },
+  "how": {
+    "title": "From briefing to launch — no surprises",
+    "subtitle": "Clear process, direct communication and delivery that works.",
+    "step1": {
+      "title": "Briefing",
+      "desc": "You share your idea, pain or need. No complicated form — a WhatsApp conversation is all it takes."
+    },
+    "step2": {
+      "title": "Proposal",
+      "desc": "Detailed scope, realistic timeline and transparent pricing. No surprise costs mid-project."
+    },
+    "step3": {
+      "title": "Development",
+      "desc": "Partial deliveries in short cycles. You track progress, give feedback and watch the product take shape."
+    },
+    "step4": {
+      "title": "Launch",
+      "desc": "Deploy, app store publishing or server go-live. Post-launch support and adjustments included."
+    }
+  },
+  "portfolio": {
+    "title": "Projects that made it to production",
+    "subtitle": "Coming soon: real cases with technology details, challenges and results.",
+    "comingSoon": "Coming soon",
+    "web": {
+      "title": "Web Project",
+      "desc": "Project description coming soon."
+    },
+    "mobile": {
+      "title": "Mobile Project",
+      "desc": "Project description coming soon."
+    },
+    "game": {
+      "title": "Game Project",
+      "desc": "Project description coming soon."
+    },
+    "cta": "Want to see more? Talk to me →"
+  },
+  "why": {
+    "title": "15 years of code.<br>Zero tolerance for mediocre projects.",
+    "p1": "Retgod is not a website factory. It's a development studio where every project gets real attention — from architecture to the final pixel.",
+    "p2": "We work with the latest market technologies because we believe the right tool makes a difference. And with 15 years of experience, we know exactly which one to choose for each scenario.",
+    "counter1": "years of experience",
+    "counter2": "projects delivered",
+    "counter3": "platforms mastered",
+    "counter4": "direct communication",
+    "card1": { "title": "Technology without limits", "desc": "We're not tied to a single stack. We choose the best tool for each project." },
+    "card2": { "title": "Results-driven", "desc": "We deliver product, not just code. What matters is working for your business." },
+    "card3": { "title": "Direct communication", "desc": "No middlemen, no support bots. You talk directly with the developer." },
+    "card4": { "title": "Quality code", "desc": "Solid architecture, tests, documentation. Product that scales and doesn't become a maintenance nightmare." },
+    "card5": { "title": "Incremental delivery", "desc": "Short cycles, constant feedback. You're never in the dark about where the project stands." },
+    "card6": { "title": "Post-delivery support", "desc": "The project doesn't end at deploy. Adjustments, bugfixes and continuous evolution." }
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "q1": "What is the average timeline for a project?",
+    "a1": "It depends on complexity. A landing page can be ready in 1–2 weeks. A full system or app can take 2 to 6 months. Your proposal includes a detailed, realistic timeline — no broken promises.",
+    "q2": "Do you work with clients worldwide?",
+    "a2": "Yes. We work 100% remotely with clients from anywhere in the world. Communication is done via WhatsApp, video calls and email.",
+    "q3": "How does payment work?",
+    "a3": "Typically an upfront payment plus installments per delivered milestone. The details are agreed in the proposal and vary depending on the project scope.",
+    "q4": "Can I follow the development process?",
+    "a4": "Yes, and that's part of the process. We do partial deliveries and periodic demos so you can see the product evolving and give real-time feedback.",
+    "q5": "Do you offer maintenance after launch?",
+    "a5": "Yes. We offer post-launch support for adjustments, fixes and product evolution. We can set up a monthly maintenance plan based on your needs.",
+    "q6": "I already have the design ready. Do you only develop?",
+    "a6": "Absolutely. If you already have a Figma file, prototype or visual reference, we just handle the development.",
+    "q7": "Do you do redesigns of existing systems?",
+    "a7": "Yes. Both visual modernization and technical refactoring — or both together."
+  },
+  "ctaFinal": {
+    "title": "Ready to bring your project to life?",
+    "text": "Tell us your idea. No commitment, no form — a WhatsApp conversation is enough to get started.",
+    "button": "💬 Talk to Retgod now →"
+  },
+  "footer": {
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "how": "How It Works",
+    "contact": "Contact",
+    "copyright": "Retgod. All rights reserved."
+  },
+  "whatsapp": {
+    "tooltip": "Talk to me now",
+    "message": "Hello%2C%20I%20found%20Retgod%20and%20would%20like%20to%20discuss%20my%20project."
+  }
+}

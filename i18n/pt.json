@@ -1,0 +1,141 @@
+{
+  "page": {
+    "title": "Retgod — Desenvolvimento Digital",
+    "lang": "pt-BR"
+  },
+  "nav": {
+    "services": "Serviços",
+    "how": "Como Funciona",
+    "portfolio": "Portfólio",
+    "about": "Sobre",
+    "faq": "FAQ",
+    "cta": "Fale no WhatsApp →",
+    "ctaMobile": "💬 Fale no WhatsApp →"
+  },
+  "hero": {
+    "badge": "Disponível para novos projetos",
+    "title": "Criamos produtos digitais que",
+    "titleHighlight": "funcionam de verdade.",
+    "subtitleBefore": "Web, mobile e ",
+    "subtitleAfter": " — 15 anos entregando código de outro nível com as tecnologias mais avançadas do mercado.",
+    "ctaPrimary": "💬 Fale no WhatsApp agora →",
+    "ctaSecondary": "Ver portfólio ↓"
+  },
+  "services": {
+    "title": "O que a Retgod entrega",
+    "subtitle": "Não nos limitamos a uma stack. Usamos a tecnologia certa para o projeto certo.",
+    "web": {
+      "title": "Desenvolvimento Web",
+      "desc": "Sistemas web, portais, e-commerce, dashboards, APIs e integrações. Interface que impressiona, back-end que sustenta.",
+      "li1": "Sites institucionais e landing pages",
+      "li2": "Sistemas e plataformas SaaS",
+      "li3": "E-commerce e lojas virtuais",
+      "li4": "APIs REST & integrações de terceiros",
+      "li5": "PWA e aplicações real-time"
+    },
+    "mobile": {
+      "title": "Desenvolvimento Mobile",
+      "desc": "Apps que as pessoas realmente usam. Nativos ou multiplataforma — com performance, UX e design que convertem.",
+      "li1": "Apps iOS e Android",
+      "li2": "Multiplataforma (React Native, Flutter)",
+      "li3": "Integração com câmera, GPS, notificações",
+      "li4": "MVP rápido até produto maduro",
+      "li5": "Publicação nas lojas incluída"
+    },
+    "games": {
+      "title": "Games",
+      "desc": "Jogos com alma. Mecânicas envolventes, gráficos que impressionam — de mobile indie a experiências completas.",
+      "li1": "Games 2D e 3D",
+      "li2": "Mobile games para iOS e Android",
+      "li3": "Games para browser (WebGL)",
+      "li4": "Protótipos e MVPs de game",
+      "li5": "Engines modernas e física realista"
+    }
+  },
+  "how": {
+    "title": "Do briefing ao lançamento — sem surpresas",
+    "subtitle": "Processo claro, comunicação direta e entrega que funciona.",
+    "step1": {
+      "title": "Briefing",
+      "desc": "Você conta sua ideia, dor ou necessidade. Sem formulário complicado — uma conversa no WhatsApp já resolve."
+    },
+    "step2": {
+      "title": "Proposta",
+      "desc": "Escopo detalhado, prazo realista e investimento transparente. Nada de custo surpresa no meio do projeto."
+    },
+    "step3": {
+      "title": "Desenvolvimento",
+      "desc": "Entregas parciais em ciclos curtos. Você acompanha o progresso, dá feedback e vê o produto tomando forma."
+    },
+    "step4": {
+      "title": "Lançamento",
+      "desc": "Deploy, publicação nas lojas ou go-live no servidor. Suporte pós-lançamento e ajustes incluídos."
+    }
+  },
+  "portfolio": {
+    "title": "Projetos que saíram do papel",
+    "subtitle": "Em breve, cases reais com detalhes de tecnologia, desafio e resultado.",
+    "comingSoon": "Em breve",
+    "web": {
+      "title": "Projeto Web",
+      "desc": "Descrição do projeto será adicionada em breve."
+    },
+    "mobile": {
+      "title": "Projeto Mobile",
+      "desc": "Descrição do projeto será adicionada em breve."
+    },
+    "game": {
+      "title": "Projeto Game",
+      "desc": "Descrição do projeto será adicionada em breve."
+    },
+    "cta": "Quer ver mais? Fale comigo →"
+  },
+  "why": {
+    "title": "15 anos de código.<br>Zero tolerância a projeto medíocre.",
+    "p1": "A Retgod não é uma fábrica de sites. É um estúdio de desenvolvimento onde cada projeto recebe atenção real — da arquitetura ao pixel final.",
+    "p2": "Trabalhamos com as tecnologias mais atuais do mercado porque acreditamos que a ferramenta certa faz diferença. E com 15 anos de experiência, sabemos exatamente qual escolher para cada cenário.",
+    "counter1": "anos de experiência",
+    "counter2": "projetos entregues",
+    "counter3": "plataformas dominadas",
+    "counter4": "comunicação direta",
+    "card1": { "title": "Tecnologia sem limitação", "desc": "Não somos reféns de uma stack. Escolhemos a melhor ferramenta para cada projeto." },
+    "card2": { "title": "Foco em resultado", "desc": "Entregamos produto, não só código. O que importa é funcionar para o seu negócio." },
+    "card3": { "title": "Comunicação direta", "desc": "Sem intermediários, sem suporte-robô. Você fala diretamente com quem desenvolve." },
+    "card4": { "title": "Código de qualidade", "desc": "Arquitetura sólida, testes, documentação. Produto que escala e não vira pesadelo de manutenção." },
+    "card5": { "title": "Entrega incremental", "desc": "Ciclos curtos, feedback constante. Você nunca fica no escuro sobre onde está o projeto." },
+    "card6": { "title": "Suporte pós-entrega", "desc": "O projeto não acaba no deploy. Ajustes, bugfixes e evolução contínua." }
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "q1": "Qual o prazo médio de um projeto?",
+    "a1": "Depende da complexidade. Uma landing page pode sair em 1–2 semanas. Um sistema ou app completo pode levar de 2 a 6 meses. Na proposta, você recebe um prazo detalhado e realista — sem promessa furada.",
+    "q2": "Vocês atendem clientes do mundo todo?",
+    "a2": "Sim. Trabalhamos 100% remoto com clientes de qualquer lugar do mundo. A comunicação é feita por WhatsApp, videoconferência e e-mail.",
+    "q3": "Como funciona o pagamento?",
+    "a3": "Normalmente entrada + parcelas por etapa entregue. Os detalhes são combinados na proposta e variam conforme o escopo do projeto.",
+    "q4": "Posso acompanhar o desenvolvimento?",
+    "a4": "Sim, e isso é parte do processo. Fazemos entregas parciais e demos periódicas para que você veja o produto evoluindo e possa dar feedback em tempo real.",
+    "q5": "Vocês fazem manutenção após o lançamento?",
+    "a5": "Sim. Oferecemos suporte pós-lançamento para ajustes, correções e evoluções do produto. Podemos fechar um plano de manutenção mensal conforme a necessidade.",
+    "q6": "Já tenho o design pronto. Vocês só desenvolvem?",
+    "a6": "Claro. Se você já tem Figma, protótipo ou referência visual, a gente só executa o desenvolvimento.",
+    "q7": "Vocês fazem redesign de sistema existente?",
+    "a7": "Sim. Tanto modernização visual quanto refatoração técnica — ou os dois juntos."
+  },
+  "ctaFinal": {
+    "title": "Pronto para tirar seu projeto do papel?",
+    "text": "Conte sua ideia. Sem compromisso, sem formulário — uma conversa no WhatsApp já é o suficiente para começar.",
+    "button": "💬 Falar com a Retgod agora →"
+  },
+  "footer": {
+    "services": "Serviços",
+    "portfolio": "Portfólio",
+    "how": "Como Funciona",
+    "contact": "Contato",
+    "copyright": "Retgod. Todos os direitos reservados."
+  },
+  "whatsapp": {
+    "tooltip": "Fale comigo agora",
+    "message": "Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Retgod%20e%20quero%20conversar%20sobre%20meu%20projeto."
+  }
+}

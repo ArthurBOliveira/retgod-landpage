@@ -1239,3 +1239,35 @@ ul {
     height: 52px;
   }
 }
+
+/* LANG TOGGLE */
+.lang-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  background: rgba(124, 58, 237, 0.08);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.3rem 0.6rem;
+  cursor: pointer;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  flex-shrink: 0;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.lang-toggle:hover {
+  border-color: rgba(124, 58, 237, 0.5);
+  color: var(--text);
+}
+
+.lang-sep {
+  opacity: 0.35;
+}
+
+.lang-toggle .active {
+  color: var(--primary);
+  font-weight: 700;
+}
